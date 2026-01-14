@@ -9,6 +9,8 @@ import VerifySlipForm from '@/components/VerifySlipForm';
 import SlipCard from '@/components/SlipCard';
 import SlipDetail from '@/components/SlipDetail';
 import { Slip } from '@/lib/slipUtils';
+import PayButton from "@/components/PayButton";
+
 
 const WorkshopDashboard: React.FC = () => {
   const navigate = useNavigate();
